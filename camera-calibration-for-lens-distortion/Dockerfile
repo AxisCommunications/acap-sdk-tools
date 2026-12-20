@@ -9,7 +9,7 @@ ARG TARGET_TOOLCHAIN=aarch64-linux-gnu
 FROM axisecp/acap-computer-vision-sdk:latest-aarch64-devel AS cv-sdk
 
 # Define the runtime image
-FROM arm64v8/ubuntu:20.04
+FROM arm64v8/ubuntu:26.04@sha256:23e51a8b3bb581e81c71036a45ce0de49f4574835de5ac07a72e31e6005efead
 
 # Get packages from the CV SDK
 COPY --from=cv-sdk /axis/python /
